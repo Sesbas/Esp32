@@ -1,0 +1,17 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, sans-serif;
+  background: #10171d;
+  color: #edf4f7;
+}
+body { margin: 0; }
+main { max-width: 680px; margin: 12vh auto 0; padding: 0 24px 32px; }
+h1 { font-size: clamp(2rem, 6vw, 3.25rem); margin: 0 0 24px; }
+.readings { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; }
+article { background: #19242d; border: 1px solid #35444e; border-radius: 18px; padding: 24px; }
+h2 { margin: 0; font-size: 1rem; font-weight: 550; }
+.value { margin: 12px 0 0; font-size: 2.65rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.temperature { color: #ffb489; }
+.humidity { color: #89ddfb; }
+.status { color: #becbd3; line-height: 1.5; }
+time { font-variant-numeric: tabular-nums; }

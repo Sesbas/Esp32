@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Monitor ESP32</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main>
+    <h1>Monitor ESP32</h1>
+    <div class="readings">
+      <article>
+        <h2>Temperatura</h2>
+        <p class="value temperature"><span id="temperature">—</span> °C</p>
+      </article>
+      <article>
+        <h2>Humedad</h2>
+        <p class="value humidity"><span id="humidity">—</span> %</p>
+      </article>
+    </div>
+    <p class="status" id="status" role="status">Esperando lecturas…</p>
+    <p class="status">Última actualización <time id="updated">—</time></p>
+  </main>
+  <script src="./app.js"></script>
+</body>
+</html>
